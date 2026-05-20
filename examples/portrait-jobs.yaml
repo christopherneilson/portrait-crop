@@ -1,0 +1,15 @@
+# Example batch manifest (paths relative to manifest file location)
+defaults:
+  preset: balanced
+  background: remove
+  validate: true
+  skip_existing: false
+jobs:
+  - id: jane-doe
+    input: raw/jane-doe.jpg
+    output: crops/jane-doe-balanced.png
+    source: raw/jane-doe.jpg
+    metadata: crops/jane-doe-balanced.json
+  - id: john-smith
+    input: raw/john-smith.png
+    output: crops/john-smith-balanced.png
