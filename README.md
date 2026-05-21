@@ -120,9 +120,21 @@ report = classify_portrait(Path("out.png"), source_path=Path("in.jpg"))
 
 ## Documentation
 
-- [docs/PIPELINE.md](docs/PIPELINE.md) — four-stage processing pipeline
-- [docs/INTEGRATION.md](docs/INTEGRATION.md) — using in other repos
-- [docs/PRESETS.md](docs/PRESETS.md) — preset reference
+Full index: **[docs/README.md](docs/README.md)**
+
+| Guide | Topic |
+|-------|--------|
+| [PIPELINE.md](docs/PIPELINE.md) | Detect → crop → post-process → validate |
+| [CLI.md](docs/CLI.md) | All commands and flags |
+| [API.md](docs/API.md) | Python library reference |
+| [PRESETS.md](docs/PRESETS.md) | Framing presets |
+| [VALIDATION.md](docs/VALIDATION.md) | QA thresholds and detector rules |
+| [MANIFEST.md](docs/MANIFEST.md) | Batch YAML format |
+| [CATALOG.md](docs/CATALOG.md) | Categories, tags, JSON schema |
+| [INTEGRATION.md](docs/INTEGRATION.md) | Other repos and CI |
+| [MIGRATION.md](docs/MIGRATION.md) | From inlined website scripts |
+| [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Common issues |
+| [DEVELOPMENT.md](docs/DEVELOPMENT.md) | Tests, releases, contributing |
 
 ## Related approaches (not in this package)
 

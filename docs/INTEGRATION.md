@@ -1,5 +1,7 @@
 # Integrating portrait-crop in other repos
 
+See also: [CLI.md](CLI.md), [MANIFEST.md](MANIFEST.md), [MIGRATION.md](MIGRATION.md), [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
 ## Install from GitHub
 
 Add to `requirements.txt`:
